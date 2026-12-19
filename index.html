@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic Media Solutions, LLC</title>
+<meta name="description" content="Kinetic Media Solutions, LLC — Atlanta area live event and production operations, application development and content creation.">
+<style>
+  html,body{margin:0;height:100%;background:#000;color:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  body.light{background:#fff;color:#000}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;padding:48px 24px;box-sizing:border-box;text-align:center}
+  img{width:min(520px,86vw);height:auto;margin-bottom:48px}
+  p{max-width:560px;line-height:1.6;font-size:17px;margin:0 0 14px}
+  .small{opacity:.6;font-size:13px;margin-top:40px}
+  a{color:#ff9100;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <img id="logo" src="kms-logo-white.png" alt="Kinetic Media Solutions">
+  <p>Kinetic Media Solutions, LLC is an Atlanta area small business that provides live event and production operations, application development and content creation services.</p>
+  <!-- <p><a href="mailto:you@kmsatl.com">you@kmsatl.com</a></p> -->
+  <p class="small">&copy; 2026 Kinetic Media Solutions, LLC &middot; Atlanta, Georgia</p>
+</main>
+<script>
+  // Random theme on each load: black bg + white logo, or white bg + black logo
+  if (Math.random() < 0.5) {
+    document.body.classList.add('light');
+    document.getElementById('logo').src = 'kms-logo-black.png';
+  }
+</script>
+</body>
+</html>
